@@ -1,5 +1,5 @@
 student management system
-project status: initial
+project status: reviewed
 this project manages student records.
 developed by: mehdibdh
 feature 1: Search students by ID.
